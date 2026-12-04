@@ -9,8 +9,8 @@ import EditorialMaskReveal from '../components/EditorialMaskReveal';
 
 export default function StudentLifePage() {
   usePageMeta(
-    "Student Life | School Name",
-    `Student Life at School Name Discover sports, creative arts, student-led clubs, leadership programs, and community initiatives in Your City.`
+    "Student Life | XYZ School",
+    `Student Life at XYZ School Discover sports, creative arts, student-led clubs, leadership programs, and community initiatives in Your City.`
   );
 
   return (
@@ -18,11 +18,11 @@ export default function StudentLifePage() {
       {/* Visual Page Introduction */}
       <PageIntro
         label="STUDENT LIFE"
-        title="Student Life at School Name"
+        title="Student Life at XYZ School"
         description={`Education at ${SCHOOL_INFO.name} extends far beyond the academic curriculum. Students discover passions, build friendships and develop character through a vibrant mix of activities.`}
         imageSrc={IMAGES.studentLifeHero}
-        imageAlt="School Name students at the sports day start"
-        imageCaption="Student Community & Celebration · School Name"
+        imageAlt="XYZ School students at the sports day start"
+        imageCaption="Student Community & Celebration · XYZ School"
       />
 
       {/* Six Core Domains */}

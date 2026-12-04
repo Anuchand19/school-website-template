@@ -7,8 +7,8 @@ import { ScrollReveal } from '../components/ScrollReveal';
 
 export default function ScheduleVisitPage() {
   usePageMeta(
-    "Schedule a Visit | School Name",
-    "Experience the School Name campus and discover the learning environment in Your City."
+    "Schedule a Visit | XYZ School",
+    "Experience the XYZ School campus and discover the learning environment in Your City."
   );
 
   // Today's date formatted as YYYY-MM-DD for datepicker min attribute
@@ -96,7 +96,7 @@ export default function ScheduleVisitPage() {
                 Schedule a Visit
               </h1>
               <p className="text-base sm:text-lg text-[#131E18]/75 font-sans mt-3 sm:mt-4 leading-relaxed">
-                Experience the School Name campus and discover the learning environment.
+                Experience the XYZ School campus and discover the learning environment.
               </p>
             </div>
 

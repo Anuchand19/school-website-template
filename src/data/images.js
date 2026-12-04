@@ -1,157 +1,156 @@
-// Placeholder image registry for the school website template.
+// Image registry for the XYZ School template.
 //
-// Every image slot in the template points at /images/placeholder.svg — a
-// neutral "Your photo here" block. Replace the placeholder paths below with
-// your school's own photos (drop the files into public/images/ and update
-// the paths), keeping the same keys so every page keeps working.
+// The photos below are high-quality stock photos from the web (Unsplash),
+// used as stand-ins for now. Replace any path with your school's own photos
+// (drop the files into public/images/ and update the paths), keeping the
+// same keys so every page keeps working.
 
 export const PLACEHOLDER_IMAGE = "/images/placeholder.svg";
 
 export const PLACEHOLDER_IMAGES = {
-  buildingExterior: PLACEHOLDER_IMAGE,
-  entranceGate: PLACEHOLDER_IMAGE,
-  pavilionPlayground: PLACEHOLDER_IMAGE,
-  playgroundAerial: PLACEHOLDER_IMAGE,
-  stageEvent: PLACEHOLDER_IMAGE,
-  stageDance: PLACEHOLDER_IMAGE,
-  sportsDay: PLACEHOLDER_IMAGE
+  buildingExterior: "/images/building.jpg",
+  entranceGate: "/images/gate.jpg",
+  pavilionPlayground: "/images/playground.jpg",
+  playgroundAerial: "/images/playground.jpg",
+  stageEvent: "/images/stage.jpg",
+  stageDance: "/images/dance.jpg",
+  sportsDay: "/images/sportsday.jpg"
 };
 
 export const IMAGES = {
   // Primary hero images
-  hero: PLACEHOLDER_IMAGE,
-  heroBuilding: PLACEHOLDER_IMAGE,
-  heroCampus: PLACEHOLDER_IMAGE,
+  hero: "/images/building.jpg",
+  heroBuilding: "/images/building.jpg",
+  heroCampus: "/images/building.jpg",
 
   // Featured story image
-  featuredStory: PLACEHOLDER_IMAGE,
+  featuredStory: "/images/stage.jpg",
 
   // About page
-  aboutHero: PLACEHOLDER_IMAGE,
-  aboutCampusArch: PLACEHOLDER_IMAGE,
-  aboutFounders: PLACEHOLDER_IMAGE,
+  aboutHero: "/images/building.jpg",
+  aboutCampusArch: "/images/building.jpg",
+  aboutFounders: "/images/classroom.jpg",
 
   // Academics page
-  academicsHero: PLACEHOLDER_IMAGE,
-  academicsLab: PLACEHOLDER_IMAGE,
-  academicsSeminar: PLACEHOLDER_IMAGE,
+  academicsHero: "/images/classroom.jpg",
+  academicsLab: "/images/lab.jpg",
+  academicsSeminar: "/images/seminar.jpg",
 
   // Campus page
-  campusHero: PLACEHOLDER_IMAGE,
-  campusAerial: PLACEHOLDER_IMAGE,
-  campusLibrary: PLACEHOLDER_IMAGE,
-  campusStudio: PLACEHOLDER_IMAGE,
-  campusSports: PLACEHOLDER_IMAGE,
+  campusHero: "/images/gate.jpg",
+  campusAerial: "/images/playground.jpg",
+  campusLibrary: "/images/library.jpg",
+  campusStudio: "/images/stage.jpg",
+  campusSports: "/images/sportsday.jpg",
 
   // Admissions page
-  admissionsHero: PLACEHOLDER_IMAGE,
-  admissionsWalk: PLACEHOLDER_IMAGE,
+  admissionsHero: "/images/gate.jpg",
+  admissionsWalk: "/images/playground.jpg",
 
   // Student life page
-  studentLifeHero: PLACEHOLDER_IMAGE,
-  studentLifeOrchestra: PLACEHOLDER_IMAGE,
-  studentLifeRobotics: PLACEHOLDER_IMAGE,
+  studentLifeHero: "/images/sportsday.jpg",
+  studentLifeOrchestra: "/images/orchestra.jpg",
+  studentLifeRobotics: "/images/robotics.jpg",
 
   // Contact page
-  contactHero: PLACEHOLDER_IMAGE,
+  contactHero: "/images/playground.jpg",
 
   // Sports page
-  sportsHero: PLACEHOLDER_IMAGE,
-  sportsIntro: PLACEHOLDER_IMAGE,
-  sportsCta: PLACEHOLDER_IMAGE,
+  sportsHero: "/images/sportsday.jpg",
+  sportsIntro: "/images/football.jpg",
+  sportsCta: "/images/basketball.jpg",
 
   // Shared slots used across pages
-  heroCampusBuilding: PLACEHOLDER_IMAGE,
-  entranceDay: PLACEHOLDER_IMAGE,
-  schoolGate: PLACEHOLDER_IMAGE,
-  campusBuilding: PLACEHOLDER_IMAGE,
-  studentsCelebration: PLACEHOLDER_IMAGE,
-  staffCommunity: PLACEHOLDER_IMAGE,
-  stagePerformance: PLACEHOLDER_IMAGE,
-  studentAchievement: PLACEHOLDER_IMAGE,
-  classroomSession: PLACEHOLDER_IMAGE,
-  illuminatedEntrance: PLACEHOLDER_IMAGE,
-  eveningCampus: PLACEHOLDER_IMAGE
+  heroCampusBuilding: "/images/building.jpg",
+  entranceDay: "/images/gate.jpg",
+  schoolGate: "/images/gate.jpg",
+  campusBuilding: "/images/building.jpg",
+  studentsCelebration: "/images/evening.jpg",
+  staffCommunity: "/images/seminar.jpg",
+  stagePerformance: "/images/stage.jpg",
+  studentAchievement: "/images/evening.jpg",
+  classroomSession: "/images/classroom.jpg",
+  illuminatedEntrance: "/images/gate.jpg",
+  eveningCampus: "/images/evening.jpg"
 };
 
-// Sports category images — replace each with your school's own sports photo.
+// Sports category images.
 export const SPORTS_CATEGORY_IMAGES = {
-  football: PLACEHOLDER_IMAGE,
-  cricket: PLACEHOLDER_IMAGE,
-  basketball: PLACEHOLDER_IMAGE,
-  volleyball: PLACEHOLDER_IMAGE,
-  badminton: PLACEHOLDER_IMAGE,
-  tableTennis: PLACEHOLDER_IMAGE,
-  athletics: PLACEHOLDER_IMAGE,
-  swimming: PLACEHOLDER_IMAGE
+  football: "/images/football.jpg",
+  cricket: "/images/cricket.jpg",
+  basketball: "/images/basketball.jpg",
+  volleyball: "/images/volleyball.jpg",
+  badminton: "/images/badminton.jpg",
+  tableTennis: "/images/tabletennis.jpg",
+  athletics: "/images/sportsday.jpg",
+  swimming: "/images/swimming.jpg"
 };
 
-// Sports facility images — replace each with your school's own facility photo.
+// Sports facility images.
 export const SPORTS_FACILITY_IMAGES = {
-  footballGround: PLACEHOLDER_IMAGE,
-  basketballCourt: PLACEHOLDER_IMAGE,
-  cricketGround: PLACEHOLDER_IMAGE,
-  indoorSportsHall: PLACEHOLDER_IMAGE,
-  athleticsTrack: PLACEHOLDER_IMAGE,
-  swimmingPool: PLACEHOLDER_IMAGE
+  footballGround: "/images/football.jpg",
+  basketballCourt: "/images/indoorsports.jpg",
+  cricketGround: "/images/cricket.jpg",
+  indoorSportsHall: "/images/badminton.jpg",
+  athleticsTrack: "/images/sportsday.jpg",
+  swimmingPool: "/images/swimming.jpg"
 };
 
-// Gallery tiles — replace the placeholder with your school's photos and
-// update the titles, alt text and categories to match.
+// Gallery tiles.
 export const GALLERY_IMAGES = [
   {
     id: 1,
-    src: PLACEHOLDER_IMAGE,
-    alt: "Your school's main campus building",
-    title: "Main Campus Architecture",
+    src: "/images/building.jpg",
+    alt: "School campus building exterior with a green lawn",
+    title: "Main Campus Building",
     category: "Campus Architecture",
     aspect: "aspect-[3/2]"
   },
   {
     id: 2,
-    src: PLACEHOLDER_IMAGE,
-    alt: "Your school's entrance gate",
-    title: "School Entrance Gate",
+    src: "/images/gate.jpg",
+    alt: "School entrance and campus building",
+    title: "School Entrance",
     category: "Campus Exterior",
     aspect: "aspect-[16/9]"
   },
   {
     id: 3,
-    src: PLACEHOLDER_IMAGE,
-    alt: "Covered pavilion and playground at your school",
-    title: "Covered Pavilion & Playground",
+    src: "/images/playground.jpg",
+    alt: "Children playing outdoors on the school grounds",
+    title: "Playground & Outdoor Play",
     category: "Campus Grounds",
     aspect: "aspect-[4/3]"
   },
   {
     id: 4,
-    src: PLACEHOLDER_IMAGE,
-    alt: "School playground from above",
-    title: "School Playground",
+    src: "/images/sportsday.jpg",
+    alt: "Sprinter at the starting blocks on the running track",
+    title: "Sports Day",
     category: "Sports",
     aspect: "aspect-[16/9]"
   },
   {
     id: 5,
-    src: PLACEHOLDER_IMAGE,
-    alt: "Sports day at your school",
-    title: "Sports Day",
-    category: "Sports",
+    src: "/images/stage.jpg",
+    alt: "Stage performance with lights and an audience",
+    title: "Stage Performance",
+    category: "Events & Celebrations",
     aspect: "aspect-[3/2]"
   },
   {
     id: 6,
-    src: PLACEHOLDER_IMAGE,
-    alt: "Stage event at your school",
-    title: "Stage Event",
+    src: "/images/dance.jpg",
+    alt: "Dance performance seen from above",
+    title: "Cultural Dance",
     category: "Events & Celebrations",
     aspect: "aspect-[3/2]"
   },
   {
     id: 7,
-    src: PLACEHOLDER_IMAGE,
-    alt: "Cultural dance performance on stage at your school",
-    title: "Cultural Performance",
+    src: "/images/evening.jpg",
+    alt: "Graduates celebrating at sunset",
+    title: "Graduation Evening",
     category: "Events & Celebrations",
     aspect: "aspect-[3/2]"
   }

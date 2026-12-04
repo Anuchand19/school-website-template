@@ -31,7 +31,7 @@ function VideoPlaceholder({ label }) {
   return (
     <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 bg-[#F5F2EA]">
       <img
-        src="/images/placeholder.svg"
+        src="/images/stage.jpg"
         alt=""
         aria-hidden="true"
         className="absolute inset-0 h-full w-full object-cover"
@@ -45,8 +45,8 @@ function VideoPlaceholder({ label }) {
 
 export default function GalleryPage() {
   usePageMeta(
-    "Campus & Community Gallery | School Name",
-    "Explore the photographic archive of School Name—capturing our architecture, learning studios, sports, and celebrations."
+    "Campus & Community Gallery | XYZ School",
+    "Explore the photographic archive of XYZ School—capturing our architecture, learning studios, sports, and celebrations."
   );
 
   return (
@@ -54,18 +54,18 @@ export default function GalleryPage() {
       {/* Visual Page Introduction */}
       <PageIntro
         label="PHOTOGRAPHIC ARCHIVE"
-        title="Life & Spaces at School Name"
+        title="Life & Spaces at XYZ School"
         description="A visual journey across our classrooms, grounds, performances, sports ground, and vibrant community traditions."
         imageSrc={IMAGES.campusBuilding}
-        imageAlt="School Name school cultural dance performance on stage"
-        imageCaption="Cultural Performance · School Name"
+        imageAlt="XYZ School school cultural dance performance on stage"
+        imageCaption="Cultural Performance · XYZ School"
       />
 
       {/* Official Editorial Image Gallery with Lightbox */}
       <ImageGallery
         images={GALLERY_IMAGES}
         title="Photographic Archive"
-        subtitle="Moments, spaces, and community celebrations across School Name"
+        subtitle="Moments, spaces, and community celebrations across XYZ School"
       />
 
       {/* School Videos — add your school's YouTube videos here */}
@@ -135,14 +135,14 @@ export default function GalleryPage() {
             {[
               { title: 'Annual Day Reel', date: 'Add date' },
               { title: 'Admissions Open Reel', date: 'Add date' },
-              { title: 'Annual Sports Day — Day 1', date: 'Add date' },
-              { title: 'Annual Sports Day — Day 2', date: 'Add date' },
-              { title: 'Cultural Festival Reel', date: 'Add date' },
+              { title: 'Annual Sports Day — Day 1', date: 'Add date', img: '/images/sportsday.jpg' },
+              { title: 'Annual Sports Day — Day 2', date: 'Add date', img: '/images/sportsday.jpg' },
+              { title: 'Cultural Festival Reel', date: 'Add date', img: '/images/dance.jpg' },
             ].map((reel) => (
               <div key={reel.title} className="overflow-hidden border border-[#131E18]/10 bg-white">
                 <div className="relative aspect-video w-full overflow-hidden bg-black">
                   <img
-                    src="/images/placeholder.svg"
+                    src={reel.img}
                     alt=""
                     aria-hidden="true"
                     className="h-full w-full object-cover"

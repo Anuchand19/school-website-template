@@ -49,7 +49,7 @@ export default function LogoJourneyPreloader() {
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876]/70" />
             <span className="text-[9px] sm:text-[10px] font-sans font-medium tracking-[0.28em] uppercase text-[#131E18]/50">
-              School Name · Institutional Canvas
+              XYZ School · Institutional Canvas
             </span>
           </div>
           <span className="text-[9px] sm:text-[10px] font-sans font-medium tracking-[0.24em] uppercase text-[#131E18]/40 hidden sm:block">
@@ -82,7 +82,7 @@ export default function LogoJourneyPreloader() {
       >
         <div className="space-y-2">
           <h1 className="font-serif text-2xl sm:text-3xl text-[#131E18] tracking-[0.22em] font-normal leading-none pl-1">
-            SCHOOL NAME
+            XYZ SCHOOL
           </h1>
           
           {/* Gold Accent Line */}

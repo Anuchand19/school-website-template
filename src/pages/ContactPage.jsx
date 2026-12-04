@@ -7,8 +7,8 @@ import { IMAGES } from '../data/images';
 
 export default function ContactPage() {
   usePageMeta(
-    "Contact | School Name",
-    `Contact School Name in ${SCHOOL_INFO.location}. Schedule an advisory dialogue or submit an admission enquiry.`
+    "Contact | XYZ School",
+    `Contact XYZ School in ${SCHOOL_INFO.location}. Schedule an advisory dialogue or submit an admission enquiry.`
   );
 
   const [formData, setFormData] = useState({
@@ -66,7 +66,7 @@ export default function ContactPage() {
         title="We welcome dialogue, questions, and personal visits."
         description={`Our campus is located at ${SCHOOL_INFO.fullAddress}. Connect directly with our admissions team and school administration.`}
         imageSrc={IMAGES.contactHero}
-        imageAlt="School Name school playground from above"
+        imageAlt="XYZ School school playground from above"
         imageCaption={`School Playground & Campus Grounds · ${SCHOOL_INFO.locationBadge}`}
       />
 
@@ -114,7 +114,7 @@ export default function ContactPage() {
               <div className="relative">
                 <img
                   src="/images/placeholder.svg"
-                  alt="Map showing School Name Higher Secondary School on School Road, Your City"
+                  alt="Map showing XYZ School Higher Secondary School on School Road, Your City"
                   className="w-full aspect-[4/3] object-cover"
                   loading="lazy"
                 />
@@ -122,7 +122,7 @@ export default function ContactPage() {
               </div>
               <div className="flex items-center justify-between gap-3 px-4 py-3">
                 <span className="text-xs sm:text-sm font-sans text-[#131E18]">
-                  School Name · Your Area, Your City
+                  XYZ School · Your Area, Your City
                 </span>
                 <span className="flex items-center gap-1.5 text-[11px] font-sans font-semibold uppercase tracking-wider text-[#C9A876] whitespace-nowrap">
                   Open in Google Maps
@@ -141,7 +141,7 @@ export default function ContactPage() {
                 {SCHOOL_INFO.hours}
               </p>
               <p className="text-[#131E18]/50 pl-6 pt-1">
-                * Note: Demonstration website for School Name · Excellence Through Education.
+                * Note: Demonstration website for XYZ School · Excellence Through Education.
               </p>
             </div>
           </div>

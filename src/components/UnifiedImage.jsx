@@ -9,7 +9,7 @@ import React, { useState, useEffect, useRef } from 'react';
  */
 export default function UnifiedImage({
   src,
-  alt = 'School Name photograph',
+  alt = 'XYZ School photograph',
   aspectRatio = 'aspect-[16/10]',
   caption,
   badge,

@@ -9,19 +9,19 @@ import { IMAGES } from '../data/images';
 
 export default function CampusPage() {
   usePageMeta(
-    "Campus | School Name",
-    `Life at School Name Explore our classrooms, library, playground, laboratories and green courtyards in Your City.`
+    "Campus | XYZ School",
+    `Life at XYZ School Explore our classrooms, library, playground, laboratories and green courtyards in Your City.`
   );
 
   return (
     <div className="bg-[#FAF8F5]">
-      {/* Visual Page Introduction with Official School Name Entrance */}
+      {/* Visual Page Introduction with Official XYZ School Entrance */}
       <PageIntro
         label="OUR CAMPUS"
-        title="Life at School Name"
+        title="Life at XYZ School"
         description="Set in Your City, our campus brings together modern learning facilities, natural green spaces and collaborative areas designed to help students focus, create and connect."
         imageSrc={IMAGES.campusHero}
-        imageAlt="School Name school campus entrance with arch and green hedge"
+        imageAlt="XYZ School school campus entrance with arch and green hedge"
         imageCaption="Campus Entrance & Welcome Gate · Your City, Your State"
       />
 
@@ -105,7 +105,7 @@ export default function CampusPage() {
       {/* Official 10-Photograph Editorial Gallery with Interactive Lightbox */}
       <ImageGallery
         title="Campus & Community Gallery"
-        subtitle="Explore the campus architecture, students, faculty, and celebrations across School Name."
+        subtitle="Explore the campus architecture, students, faculty, and celebrations across XYZ School."
       />
 
       {/* Logical User Journey Next Step */}

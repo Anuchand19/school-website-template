@@ -2,9 +2,9 @@
 // Replace every placeholder value in SCHOOL_CONFIG with your school's own details.
 
 export const SCHOOL_CONFIG = {
-  name: "School Name",
-  shortName: "School Name",
-  fullName: "School Name Higher Secondary School",
+  name: "XYZ School",
+  shortName: "XYZ School",
+  fullName: "XYZ School Higher Secondary School",
   tagline: "Excellence Through Education",
   subtagline: "An education built around curiosity, character and the confidence to explore what comes next.",
   logo: "/placeholder-logo.svg",
@@ -25,7 +25,7 @@ export const SCHOOL_CONFIG = {
   management: "Private Unaided (Recognised)",
   medium: "English",
   hours: "Monday – Saturday 9:30 AM – 5:00 PM · Sunday Closed",
-  isDemoNotice: "School Name · Excellence Through Education",
+  isDemoNotice: "XYZ School · Excellence Through Education",
   philosophy: "Learning should give students the confidence to ask better questions, explore their interests and contribute meaningfully to the world around them.",
   stats: [
     { value: "2000", label: "ESTABLISHED", sub: "Private, recognised school" },
@@ -88,21 +88,21 @@ export const PILLARS = [
     title: "CURIOSITY",
     subtitle: "Inquiry without boundaries",
     description: "Questions are the beginning of meaningful learning. Students are encouraged to investigate, experiment and look beyond the obvious.",
-    image: "/images/placeholder.svg"
+    image: "/images/lab.jpg"
   },
   {
     number: "02",
     title: "CHARACTER",
     subtitle: "Ethical agency & empathy",
     description: "Learning is also about how we treat others, respond to challenges and contribute to the communities around us.",
-    image: "/images/placeholder.svg"
+    image: "/images/seminar.jpg"
   },
   {
     number: "03",
     title: "CAPABILITY",
     subtitle: "Turning ideas into action",
     description: "Students develop the knowledge, skills and confidence to turn ideas into action across academic disciplines and real-world challenges.",
-    image: "/images/placeholder.svg"
+    image: "/images/robotics.jpg"
   }
 ];
 
@@ -133,7 +133,7 @@ export const ACADEMIC_DIVISIONS = [
       "Daily circle reflection and expressive arts"
     ],
     environment: "Bright classrooms with child-height materials, dedicated outdoor play spaces, and cozy reading corners.",
-    image: "/images/placeholder.svg"
+    image: "/images/playground.jpg"
   },
   {
     id: "primary",
@@ -160,7 +160,7 @@ export const ACADEMIC_DIVISIONS = [
       "Games and physical education"
     ],
     environment: "Light-filled classrooms with writeable surfaces, class mini-libraries, and immediate access to outdoor green courtyards.",
-    image: "/images/placeholder.svg"
+    image: "/images/classroom.jpg"
   },
   {
     id: "middle-school",
@@ -187,7 +187,7 @@ export const ACADEMIC_DIVISIONS = [
       "Athletics and team games"
     ],
     environment: "Science and computer laboratories, design and activity rooms, collaborative study spaces, and quiet reading areas.",
-    image: "/images/placeholder.svg"
+    image: "/images/dance.jpg"
   },
   {
     id: "secondary",
@@ -214,7 +214,7 @@ export const ACADEMIC_DIVISIONS = [
       "Career guidance for higher studies"
     ],
     environment: "Seminar rooms, quiet study areas, science and computer laboratories, and a college and career guidance corner.",
-    image: "/images/placeholder.svg"
+    image: "/images/seminar.jpg"
   }
 ];
 
@@ -257,24 +257,24 @@ export const CAMPUS_AREAS = [
     tag: "LEARNING SPACES",
     title: "THE CLASSROOMS",
     description: "Bright, flexible spaces designed for discussion and focused study, with adaptable furniture for both collaborative teamwork and independent study.",
-    caption: "Learning in Action · School Name",
-    image: "/images/placeholder.svg"
+    caption: "Learning in Action · XYZ School",
+    image: "/images/classroom.jpg"
   },
   {
     id: "library",
     tag: "KNOWLEDGE HUB",
     title: "THE LIBRARY & STUDY AREAS",
     description: "A quiet heart of the school with a library, reading areas and study zones, where students browse books and read in calm corners.",
-    caption: "Library & Study Areas · School Name",
-    image: "/images/placeholder.svg"
+    caption: "Library & Study Areas · XYZ School",
+    image: "/images/library.jpg"
   },
   {
     id: "science-tech",
     tag: "CAMPUS ARCHITECTURE",
     title: "MAIN ACADEMIC BUILDING",
     description: "The multi-storey main building, with classrooms, science and computer laboratories, and the school office.",
-    caption: "Main Academic Building & Facilities · School Name",
-    image: "/images/placeholder.svg"
+    caption: "Main Academic Building & Facilities · XYZ School",
+    image: "/images/building.jpg"
   },
   {
     id: "arts",
@@ -282,7 +282,7 @@ export const CAMPUS_AREAS = [
     title: "STAGE & CULTURAL VENUE",
     description: "The school stage for Annual Day, music, dance and drama — where students perform for parents and the school community.",
     caption: "Cultural Performing Stage & Festivities",
-    image: "/images/placeholder.svg"
+    image: "/images/stage.jpg"
   },
   {
     id: "sport",
@@ -290,7 +290,7 @@ export const CAMPUS_AREAS = [
     title: "STUDENT RECREATION & COMMUNITY",
     description: "High-quality open spaces and facilities supporting vibrant school life, physical activities, and student camaraderie.",
     caption: "Student Community & School Spirit",
-    image: "/images/placeholder.svg"
+    image: "/images/sportsday.jpg"
   },
   {
     id: "outdoors",
@@ -298,7 +298,7 @@ export const CAMPUS_AREAS = [
     title: "ENTRANCE & OUTDOOR SPACES",
     description: "Open courtyards, trees and gardens where students and families are welcomed each morning under our iconic entrance arch.",
     caption: "Campus Entrance & Green Environs",
-    image: "/images/placeholder.svg"
+    image: "/images/gate.jpg"
   }
 ];
 
@@ -313,7 +313,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Student Spirit & Physical Wellbeing",
     subcategories: "Athletics · Physical Fitness · Team Activities · Sportsmanship",
     description: "Joyful celebrations, physical vitality, and teamwork fostering healthy habits and camaraderie across the school grounds.",
-    image: "/images/placeholder.svg"
+    image: "/images/sportsday.jpg"
   },
   {
     id: "arts",
@@ -321,7 +321,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Cultural & Stage Productions",
     subcategories: "Music · Dance · Drama · Annual Day Festivities",
     description: "Dedicated stage performance spaces give students avenues to showcase artistic talent, drama, musical choreography, and stage presence.",
-    image: "/images/placeholder.svg"
+    image: "/images/stage.jpg"
   },
   {
     id: "clubs",
@@ -329,7 +329,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Academic Recognition & Projects",
     subcategories: "Science · Reading · Debate · Creative Clubs",
     description: "Student societies and academic forums recognising student milestones and intellectual dedication.",
-    image: "/images/placeholder.svg"
+    image: "/images/seminar.jpg"
   },
   {
     id: "leadership",
@@ -337,7 +337,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Student Voice & Presentations",
     subcategories: "Student Council · Peer Mentoring · Presentations",
     description: "Through collaborative seminars and lecture presentations, students build the poise and clarity to express ideas with confidence.",
-    image: "/images/placeholder.svg"
+    image: "/images/seminar.jpg"
   },
   {
     id: "community",
@@ -345,7 +345,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Faculty Mentorship & Family Partnerships",
     subcategories: "Mentorship · Community Celebrations · Parent Dialogues",
     description: "Engaged mentorship between experienced educators, caring staff, and families supporting every student's learning journey.",
-    image: "/images/placeholder.svg"
+    image: "/images/classroom.jpg"
   },
   {
     id: "trips",
@@ -353,7 +353,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Festivals & Outdoor Gatherings",
     subcategories: "Campus Walkthroughs · Special Assemblies · Celebrations",
     description: "Memorable school traditions, annual assemblies, and gatherings under our welcoming campus arch in Your City.",
-    image: "/images/placeholder.svg"
+    image: "/images/evening.jpg"
   }
 ];
 
@@ -364,28 +364,28 @@ export const STUDENT_EVENTS = [
     title: "ANNUAL DAY & STAGE PERFORMANCE",
     category: "Cultural Performance",
     description: "An evening of student music, dance and drama on the main campus stage, performed for parents and the school community.",
-    image: "/images/placeholder.svg"
+    image: "/images/stage.jpg"
   },
   {
     date: "ADMISSIONS",
     title: "PRE-KG ADMISSIONS OPEN",
     category: "Admissions",
     description: "Pre-KG admissions open each year — update this with your school's admission season.",
-    image: "/images/placeholder.svg"
+    image: "/images/playground.jpg"
   },
   {
     date: "THROUGH THE YEAR",
     title: "STUDENT TALENT COMPETITIONS",
     category: "Cultural & Academic",
     description: "Talent competitions and cultural contests where students perform and compete before the school community.",
-    image: "/images/placeholder.svg"
+    image: "/images/dance.jpg"
   },
   {
     date: "MILESTONE",
     title: "YOUR SCHOOL'S MILESTONE",
     category: "School Milestone",
     description: "Replace with your school's milestone — for example, a founding anniversary or a decade of learning.",
-    image: "/images/placeholder.svg"
+    image: "/images/evening.jpg"
   }
 ];
 
@@ -450,7 +450,7 @@ export const SCHOOL_LEADERSHIP = [
     role: "Founder",
     initials: "FN",
     image: null,
-    bio: "Founded School Name Higher Secondary School in Your Area in 2000."
+    bio: "Founded XYZ School Higher Secondary School in Your Area in 2000."
   },
   {
     name: "Principal Name",
@@ -474,8 +474,8 @@ export const LEADERSHIP_TEAM = [
     role: "Teachers & Mentors, Pre-KG to Std XII",
     degrees: "Experienced Educators & Subject Specialists",
     quote: "Our goal is to nurture thoughtful, capable young people who are ready to make a positive contribution to the world.",
-    bio: "The faculty at School Name bring together experienced educators committed to academic depth, character formation, and patient mentorship.",
-    image: "/images/placeholder.svg"
+    bio: "The faculty at XYZ School bring together experienced educators committed to academic depth, character formation, and patient mentorship.",
+    image: "/images/classroom.jpg"
   },
   {
     name: "Secondary & Higher Secondary Teachers",
@@ -483,7 +483,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Subject Specialists",
     quote: "Older students thrive when treated with intellectual respect and given real ownership of their learning.",
     bio: "Guiding students through the Secondary and Higher Secondary curriculum, board examination preparation, and higher studies.",
-    image: "/images/placeholder.svg"
+    image: "/images/seminar.jpg"
   },
   {
     name: "Primary & Early Years Teachers",
@@ -491,7 +491,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Early Childhood Specialists",
     quote: "Foundations matter. When young children feel secure and curious, their ability to learn expands exponentially.",
     bio: "Fostering literacy, inquiry, and project work across the foundational years.",
-    image: "/images/placeholder.svg"
+    image: "/images/playground.jpg"
   },
   {
     name: "Student Life & Wellbeing",
@@ -499,7 +499,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Mentorship & Pastoral Care",
     quote: "Character is forged not in theory, but in how we play, collaborate, and support one another each day.",
     bio: "Supporting student spirit, cultural celebrations, sports, and community activities.",
-    image: "/images/placeholder.svg"
+    image: "/images/sportsday.jpg"
   }
 ];
 
@@ -510,9 +510,9 @@ export const EDITORIAL_NEWS = [
     featured: true,
     date: "ANNUAL DAY",
     category: "CULTURAL CELEBRATION",
-    title: "Annual Stage Performance Lights Up School Name Campus",
+    title: "Annual Stage Performance Lights Up XYZ School Campus",
     summary: "Students across grades captivated parents and faculty with an evening of music, dance, and dramatic expression on the illuminated main stage.",
-    image: "/images/placeholder.svg"
+    image: "/images/stage.jpg"
   },
   {
     id: "news-2",
@@ -521,7 +521,7 @@ export const EDITORIAL_NEWS = [
     category: "PRESENTATIONS",
     title: "Classroom Learning & Seminar Presentations",
     summary: "Inside our classrooms, where learners engage in lively dialogue, presentations, and collaborative academic discovery.",
-    image: "/images/placeholder.svg"
+    image: "/images/classroom.jpg"
   },
   {
     id: "news-3",
@@ -530,7 +530,7 @@ export const EDITORIAL_NEWS = [
     category: "RECOGNITION",
     title: "Academic Recognition & Book Awards Assembly",
     summary: "Faculty and leadership recognize student dedication, scholarly achievements, and reading milestones during the term honours ceremony.",
-    image: "/images/placeholder.svg"
+    image: "/images/evening.jpg"
   }
 ];
 
@@ -540,35 +540,35 @@ export const STUDENT_LIFE_TABS = [
     id: "sport",
     title: "COMMUNITY",
     label: "School Spirit, Friendship & Celebrations",
-    image: "/images/placeholder.svg",
+    image: "/images/sportsday.jpg",
     description: "Students celebrating milestones, building lasting camaraderie, and thriving in an encouraging school environment."
   },
   {
     id: "art",
     title: "STAGE & ARTS",
     label: "Cultural Celebrations & Stage Productions",
-    image: "/images/placeholder.svg",
+    image: "/images/stage.jpg",
     description: "Spectacular stage performances, musical dramas, and festive celebrations under illuminated concert lighting."
   },
   {
     id: "clubs",
     title: "LEARNING SESSIONS",
     label: "Lectures, Seminars & Presentations",
-    image: "/images/placeholder.svg",
+    image: "/images/seminar.jpg",
     description: "Interactive learning and collaborative academic seminars in our classrooms."
   },
   {
     id: "leadership",
     title: "ACHIEVEMENT",
     label: "Merit Recognition & Academic Honors",
-    image: "/images/placeholder.svg",
+    image: "/images/evening.jpg",
     description: "Formal book prizes, academic honors, and teacher mentorship recognizing hard work and excellence."
   },
   {
     id: "community",
     title: "FESTIVALS",
     label: "Festivals & Evening Events",
-    image: "/images/placeholder.svg",
+    image: "/images/evening.jpg",
     description: "Festive gatherings and celebrations on campus."
   }
 ];
@@ -578,25 +578,25 @@ export const CAMPUS_ASYMMETRIC_GRID = [
   {
     label: "LEARNING STUDIOS",
     size: "large",
-    image: "/images/placeholder.svg",
+    image: "/images/classroom.jpg",
     caption: "Academic classrooms supporting interactive presentations and collaborative inquiry."
   },
   {
     label: "MAIN BUILDING",
     size: "small",
-    image: "/images/placeholder.svg",
+    image: "/images/building.jpg",
     caption: "Multi-storey campus building housing smart learning facilities and administration."
   },
   {
     label: "COURTYARD & GATE",
     size: "small",
-    image: "/images/placeholder.svg",
+    image: "/images/gate.jpg",
     caption: "Historic entrance gates and paved courtyards greeting students every morning."
   },
   {
     label: "CAMPUS ENTRANCE",
     size: "large",
-    image: "/images/placeholder.svg",
+    image: "/images/gate.jpg",
     caption: "Iconic entrance archway with lush hedges and evergreen trees in Your City."
   }
 ];
@@ -606,14 +606,14 @@ export const SPORTS_PROGRAM_DATA = {
   hero: {
     heading: "PLAY. PERFORM. EXCEL.",
     subheading: "Discover a culture of discipline, teamwork, confidence and sporting excellence.",
-    tagline: "SPORTS AT School Name",
-    image: "/images/placeholder.svg"
+    tagline: "SPORTS AT XYZ School",
+    image: "/images/sportsday.jpg"
   },
   introduction: {
     badge: "ATHLETIC PHILOSOPHY",
     heading: "MORE THAN A GAME",
-    narrative: "At School Name, sport is an indispensable cornerstone of character formation. We believe physical education instills values that last a lifetime—teaching students how to lead under pressure, support teammates in moments of difficulty, and pursue mastery with humility.",
-    image: "/images/placeholder.svg",
+    narrative: "At XYZ School, sport is an indispensable cornerstone of character formation. We believe physical education instills values that last a lifetime—teaching students how to lead under pressure, support teammates in moments of difficulty, and pursue mastery with humility.",
+    image: "/images/football.jpg",
     values: [
       { name: "Discipline", desc: "Consistency in training, respect for rules, and personal accountability." },
       { name: "Teamwork", desc: "Collaborative trust that places the group's success above personal glory." },
@@ -632,7 +632,7 @@ export const SPORTS_CATEGORIES = [
     name: "Football",
     tagline: "Vision, Precision & Pitch Awareness",
     description: "Teamwork, stamina and ball skills on the school playground, coached by our physical education teachers.",
-    image: "/images/placeholder.svg",
+    image: "/images/football.jpg",
     season: "Through the year",
     grades: "Std I–XII",
     teams: "School teams"
@@ -642,7 +642,7 @@ export const SPORTS_CATEGORIES = [
     name: "Cricket",
     tagline: "Tradition, Technique & Strategic Prowess",
     description: "Batting, bowling and fielding skills, practised on the school ground with classmates and friends.",
-    image: "/images/placeholder.svg",
+    image: "/images/cricket.jpg",
     season: "Through the year",
     grades: "Std I–XII",
     teams: "School teams"
@@ -652,7 +652,7 @@ export const SPORTS_CATEGORIES = [
     name: "Basketball",
     tagline: "Agility, Speed & Transition Play",
     description: "Shooting, passing and teamwork on the school basketball court, for boys and girls.",
-    image: "/images/placeholder.svg",
+    image: "/images/basketball.jpg",
     season: "Through the year",
     grades: "Std I–XII",
     teams: "School teams"
@@ -662,7 +662,7 @@ export const SPORTS_CATEGORIES = [
     name: "Volleyball",
     tagline: "Coordination, Spiking & Defensive Grit",
     description: "Serving, spiking and court play, building coordination and teamwork across age groups.",
-    image: "/images/placeholder.svg",
+    image: "/images/volleyball.jpg",
     season: "Through the year",
     grades: "Std I–XII",
     teams: "School teams"
@@ -672,7 +672,7 @@ export const SPORTS_CATEGORIES = [
     name: "Badminton",
     tagline: "Reflexes, Precision & Footwork Speed",
     description: "Reflexes, footwork and stroke play in the school's indoor sports area.",
-    image: "/images/placeholder.svg",
+    image: "/images/badminton.jpg",
     season: "Through the year",
     grades: "Std I–XII",
     teams: "School teams"
@@ -682,7 +682,7 @@ export const SPORTS_CATEGORIES = [
     name: "Table Tennis",
     tagline: "Focus, Spin Dynamics & Rapid Reaction",
     description: "Spin, hand-eye coordination and rally play in the school's indoor sports area.",
-    image: "/images/placeholder.svg",
+    image: "/images/tabletennis.jpg",
     season: "Through the year",
     grades: "Std I–XII",
     teams: "School teams"
@@ -692,7 +692,7 @@ export const SPORTS_CATEGORIES = [
     name: "Athletics",
     tagline: "Pace, Power & Competitive Endurance",
     description: "Sprints, middle-distance running, jumps and relays on the school playground.",
-    image: "/images/placeholder.svg",
+    image: "/images/sportsday.jpg",
     season: "Through the year",
     grades: "Std I–XII",
     teams: "School teams"
@@ -702,7 +702,7 @@ export const SPORTS_CATEGORIES = [
     name: "Games & Fitness",
     tagline: "Movement, Fitness & Play",
     description: "Daily games, fitness and physical education on the school playground, building healthy habits for life.",
-    image: "/images/placeholder.svg",
+    image: "/images/playground.jpg",
     season: "Through the year",
     grades: "Pre-KG–XII",
     teams: "School teams"
@@ -749,7 +749,7 @@ export const SPORTS_FACILITIES = [
     category: "Open Ground",
     specs: "Outdoor Ground",
     description: "The school playground, used for football, athletics and daily games and physical education.",
-    image: "/images/placeholder.svg",
+    image: "/images/football.jpg",
     badge: "OPEN GROUND"
   },
   {
@@ -758,7 +758,7 @@ export const SPORTS_FACILITIES = [
     category: "Outdoor & Indoor Courts",
     specs: "Outdoor & Indoor Courts",
     description: "The school basketball court, used for practice, physical education and inter-class games.",
-    image: "/images/placeholder.svg",
+    image: "/images/indoorsports.jpg",
     badge: "OUTDOOR COURT"
   },
   {
@@ -767,7 +767,7 @@ export const SPORTS_FACILITIES = [
     category: "Open Ground",
     specs: "Outdoor Ground",
     description: "Space on the school ground for cricket practice and friendly matches.",
-    image: "/images/placeholder.svg",
+    image: "/images/cricket.jpg",
     badge: "OPEN GROUND"
   },
   {
@@ -776,7 +776,7 @@ export const SPORTS_FACILITIES = [
     category: "Indoor Complex",
     specs: "Indoor Area",
     description: "The covered indoor sports area on campus, used for badminton, table tennis and indoor games.",
-    image: "/images/placeholder.svg",
+    image: "/images/badminton.jpg",
     badge: "INDOOR AREA"
   },
   {
@@ -785,7 +785,7 @@ export const SPORTS_FACILITIES = [
     category: "Track & Field",
     specs: "Outdoor Ground",
     description: "Running and athletics on the school playground, used for sports days and daily physical education.",
-    image: "/images/placeholder.svg",
+    image: "/images/sportsday.jpg",
     badge: "OPEN GROUND"
   },
   {
@@ -794,7 +794,7 @@ export const SPORTS_FACILITIES = [
     category: "Outdoor Ground",
     specs: "Outdoor Ground",
     description: "The open playground and assembly ground at the heart of the campus, used for assemblies, games and school gatherings.",
-    image: "/images/placeholder.svg",
+    image: "/images/playground.jpg",
     badge: "OUTDOOR GROUND"
   }
 ];

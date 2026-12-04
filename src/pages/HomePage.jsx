@@ -13,8 +13,8 @@ import { ScrollReveal } from '../components/ScrollReveal';
 
 export default function HomePage() {
   usePageMeta(
-    "School Name | Excellence Through Education",
-    "School Name — Excellence Through Education. An education built around curiosity, character and the confidence to explore what comes next."
+    "XYZ School | Excellence Through Education",
+    "XYZ School — Excellence Through Education. An education built around curiosity, character and the confidence to explore what comes next."
   );
 
   let preloaderData = null;
@@ -40,7 +40,7 @@ export default function HomePage() {
       title: "EARLY YEARS",
       grades: "Pre-KG – UKG · Ages 3 – 5",
       description: "Curiosity, movement, conversation and discovery through structured play, storytelling and hands-on investigation.",
-      image: "/images/placeholder.svg",
+      image: "/images/playground.jpg",
       link: "/academics"
     },
     {
@@ -49,7 +49,7 @@ export default function HomePage() {
       title: "PRIMARY",
       grades: "Std I – V · Ages 6 – 10",
       description: "Foundational literacy, mathematical reasoning, scientific inquiry, digital literacy, and collaborative problem-solving.",
-      image: "/images/placeholder.svg",
+      image: "/images/classroom.jpg",
       link: "/academics"
     },
     {
@@ -58,7 +58,7 @@ export default function HomePage() {
       title: "MIDDLE SCHOOL",
       grades: "Std VI – VIII · Ages 11 – 13",
       description: "Independent learning, research and problem solving, guided by subject specialists in the sciences, mathematics and languages.",
-      image: "/images/placeholder.svg",
+      image: "/images/seminar.jpg",
       link: "/academics"
     },
     {
@@ -67,7 +67,7 @@ export default function HomePage() {
       title: "SECONDARY & HIGHER SECONDARY",
       grades: "Std IX – XII · Ages 14 – 18",
       description: "Advanced subject mastery, laboratory sciences, analytical writing and Secondary and Higher Secondary preparation under the State Board.",
-      image: "/images/placeholder.svg",
+      image: "/images/lab.jpg",
       link: "/academics"
     }
   ];
@@ -80,17 +80,17 @@ export default function HomePage() {
           ========================================================================= */}
       <section className="relative min-h-[90vh] lg:min-h-screen flex items-center pt-28 pb-20 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 overflow-hidden">
         
-        {/* Photographic Canvas: Official School Name Campus Building */}
+        {/* Photographic Canvas: Official XYZ School Campus Building */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/placeholder.svg"
+            src="/images/building.jpg"
             onError={(e) => {
               if (!e.currentTarget.dataset.fallback) {
                 e.currentTarget.dataset.fallback = 'true';
                 e.currentTarget.src = '/images/placeholder.svg';
               }
             }}
-            alt="School Name Campus Architecture"
+            alt="XYZ School Campus Architecture"
             className="w-full h-full object-cover object-[62%_center] md:object-[70%_center] lg:object-[68%_center] will-change-transform"
             style={{
               transform: heroImageRevealed ? 'scale(1) translate3d(0, 0, 0)' : 'scale(1.05) translate3d(0, 0, 0)',
@@ -137,7 +137,7 @@ export default function HomePage() {
               <div className="flex items-center gap-3">
                 <span className="w-5 sm:w-6 h-[1.5px] bg-[#C9A876] animate-draw-line" />
                 <span className="text-xs sm:text-sm font-sans font-bold tracking-[0.24em] uppercase text-[#131E18]">
-                  School Name
+                  XYZ School
                 </span>
               </div>
               <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block pl-8 sm:pl-9">
@@ -179,7 +179,7 @@ export default function HomePage() {
               }}
             >
               <Link to="/about" className="btn-primary group">
-                <span>EXPLORE School Name</span>
+                <span>EXPLORE XYZ School</span>
                 <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
               <Link to="/admissions/apply" className="hero-keep-dark-btn btn-secondary group">
@@ -193,7 +193,7 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          02 — INTRODUCTION (Who School Name is — Ethos & Foundational Pillars)
+          02 — INTRODUCTION (Who XYZ School is — Ethos & Foundational Pillars)
           ========================================================================= */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
@@ -203,14 +203,14 @@ export default function HomePage() {
             <div className="flex items-center gap-3 mb-2">
               <span className="w-5 h-[1.5px] bg-[#C9A876]" />
               <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
-                ABOUT School Name
+                ABOUT XYZ School
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal leading-[1.18] tracking-tight">
               An education built on purpose, character and intellectual confidence.
             </h2>
             <p className="text-base sm:text-lg text-[#131E18]/75 font-sans leading-relaxed mt-4">
-              At School Name, students develop the curiosity to question deeply, the discipline to master foundational knowledge, and the independence to pursue excellence across academics, the arts, and community leadership.
+              At XYZ School, students develop the curiosity to question deeply, the discipline to master foundational knowledge, and the independence to pursue excellence across academics, the arts, and community leadership.
             </p>
           </div>
 
@@ -253,7 +253,7 @@ export default function HomePage() {
               <div className="relative aspect-[4/3] overflow-hidden group">
                 <img
                   src={IMAGES.aboutFounders}
-                  alt="School Name leadership, educators, and community"
+                  alt="XYZ School leadership, educators, and community"
                   className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                   loading="lazy"
                 />
@@ -383,8 +383,8 @@ export default function HomePage() {
           {/* Section 14: One Large, Prominent School-Building Photograph */}
           <div className="relative aspect-[16/9] overflow-hidden group">
             <img
-              src="/images/placeholder.svg"
-              alt="School Name Campus Entrance and Architectural Welcome Pavilion"
+              src="/images/gate.jpg"
+              alt="XYZ School Campus Entrance and Architectural Welcome Pavilion"
               className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
               loading="lazy"
             />
@@ -448,10 +448,10 @@ export default function HomePage() {
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal leading-[1.18] tracking-tight">
-              Student Life at School Name
+              Student Life at XYZ School
             </h2>
             <p className="text-base sm:text-lg text-[#131E18]/75 font-sans leading-relaxed mt-4">
-              Education at School Name extends far beyond examinations. Through sports, musical performance, student leadership, and community service, our students develop lasting friendships, genuine curiosity, and personal confidence.
+              Education at XYZ School extends far beyond examinations. Through sports, musical performance, student leadership, and community service, our students develop lasting friendships, genuine curiosity, and personal confidence.
             </p>
           </div>
 
@@ -463,7 +463,7 @@ export default function HomePage() {
               <div className="relative aspect-[16/10] overflow-hidden group card-sports">
                 <img
                   src={IMAGES.studentsCelebration}
-                  alt="School Name students at the sports day start, with the school flag"
+                  alt="XYZ School students at the sports day start, with the school flag"
                   className="w-full h-full object-cover img-unified filter brightness-[0.98]"
                   loading="lazy"
                 />
@@ -623,11 +623,11 @@ export default function HomePage() {
               </div>
 
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal leading-[1.16] tracking-tight">
-                Ready to begin your journey at School Name?
+                Ready to begin your journey at XYZ School?
               </h2>
 
               <p className="text-base sm:text-lg text-[#131E18]/75 font-sans leading-relaxed">
-                We welcome families who value academic curiosity, personal integrity, and a supportive community. Discover our admissions process or schedule an on-campus visit to experience School Name in person.
+                We welcome families who value academic curiosity, personal integrity, and a supportive community. Discover our admissions process or schedule an on-campus visit to experience XYZ School in person.
               </p>
 
               {/* Two Clear Unambiguous Conversion Buttons (Section 16 & 18) */}
@@ -648,12 +648,12 @@ export default function HomePage() {
               <div className="relative aspect-[16/11] overflow-hidden group">
                 <img
                   src={IMAGES.schoolGate}
-                  alt="School Name school campus entrance gate and welcome archway"
+                  alt="XYZ School school campus entrance gate and welcome archway"
                   className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                   loading="lazy"
                 />
                 <div className="absolute bottom-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876]">
-                  School Name CAMPUS · WELCOME PAVILION
+                  XYZ School CAMPUS · WELCOME PAVILION
                 </div>
               </div>
             </div>

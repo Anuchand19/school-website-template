@@ -175,7 +175,7 @@ export default function Footer() {
         {/* Bottom Tier: Minimal Legal & Copyright */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-xs text-white/40 font-sans text-center">
           <div>
-            © {new Date().getFullYear()}{' '}School Name. All rights reserved.
+            © {new Date().getFullYear()}{' '}XYZ School. All rights reserved.
           </div>
         </div>
 

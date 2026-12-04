@@ -166,14 +166,14 @@ export default function BrandLogo({
       className="group inline-flex items-center gap-3 sm:gap-3.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
       aria-label={`${SCHOOL_INFO.name} - ${SCHOOL_INFO.tagline}`}
     >
-      {/* Official School Name Crest / Emblem Reserved Slot */}
+      {/* Official XYZ School Crest / Emblem Reserved Slot */}
       <div 
         ref={logoSlotRef}
         className={`relative shrink-0 flex items-center justify-center transition-transform duration-300 ${
           isSettled ? 'group-hover:scale-105' : ''
         } w-10 h-10 sm:w-11 sm:h-11`}
       >
-        {/* The Continuous School Name Emblem Element (Center -> Header Journey) */}
+        {/* The Continuous XYZ School Emblem Element (Center -> Header Journey) */}
         <div
           style={emblemWrapperStyle}
           className="w-full h-full flex items-center justify-center will-change-transform pointer-events-none"

@@ -7,8 +7,8 @@ import { ScrollReveal } from '../components/ScrollReveal';
 
 export default function ApplicationPage() {
   usePageMeta(
-    "Start Your Application | School Name",
-    "Begin your candidate profile for the upcoming academic session at School Name."
+    "Start Your Application | XYZ School",
+    "Begin your candidate profile for the upcoming academic session at XYZ School."
   );
 
   const [formData, setFormData] = useState({

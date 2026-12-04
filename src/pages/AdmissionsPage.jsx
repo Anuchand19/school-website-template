@@ -13,8 +13,8 @@ import { IMAGES } from '../data/images';
 
 export default function AdmissionsPage() {
   usePageMeta(
-    "Admissions | School Name",
-    `Admissions at School Name Review our four-step admissions process, age criteria, required documents, and frequently asked questions.`
+    "Admissions | XYZ School",
+    `Admissions at XYZ School Review our four-step admissions process, age criteria, required documents, and frequently asked questions.`
   );
 
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
@@ -24,14 +24,14 @@ export default function AdmissionsPage() {
       {/* Visual Page Introduction */}
       <PageIntro
         label="ADMISSIONS"
-        title="Admissions at School Name"
+        title="Admissions at XYZ School"
         description="We welcome families who share our belief in a curious, balanced and thoughtful education. Learn about our admissions process and how to apply."
         imageSrc={IMAGES.admissionsHero}
-        imageAlt="School Name students at the annual sports day"
-        imageCaption="Sports Day · School Name, Your City"
+        imageAlt="XYZ School students at the annual sports day"
+        imageCaption="Sports Day · XYZ School, Your City"
       />
 
-      {/* Why Families Choose School Name */}
+      {/* Why Families Choose XYZ School */}
       <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
         <div className="max-w-2xl mb-10 sm:mb-16">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
@@ -202,7 +202,7 @@ export default function AdmissionsPage() {
             Begin Your Journey
           </h2>
           <p className="text-sm sm:text-base text-[#131E18]/75 font-sans leading-relaxed">
-            Our admissions team is available to answer questions, guide you through application requirements, and arrange your family visit to School Name.
+            Our admissions team is available to answer questions, guide you through application requirements, and arrange your family visit to XYZ School.
           </p>
           <div className="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 sm:gap-4">
             <Link

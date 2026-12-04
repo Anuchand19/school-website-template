@@ -10,8 +10,8 @@ import { IMAGES } from '../data/images';
 
 export default function EventsPage() {
   usePageMeta(
-    "Events & Traditions | School Name",
-    "Discover the annual calendar of performances, talent competitions, Annual Day and community traditions at School Name."
+    "Events & Traditions | XYZ School",
+    "Discover the annual calendar of performances, talent competitions, Annual Day and community traditions at XYZ School."
   );
 
   return (
@@ -22,7 +22,7 @@ export default function EventsPage() {
         title="Events & Gatherings"
         description="Throughout the academic year, our school gathers for Annual Day performances, talent competitions and community events."
         imageSrc={IMAGES.stagePerformance}
-        imageAlt="School Name school student stage performance"
+        imageAlt="XYZ School school student stage performance"
         imageCaption={`School Stage & Performance Venue · ${SCHOOL_INFO.locationBadge}`}
       />
 
@@ -83,7 +83,7 @@ export default function EventsPage() {
 
                   <div className="pt-2 flex items-center gap-2 text-xs font-sans text-[#131E18]/60">
                     <MapPin className="w-3.5 h-3.5 text-[#C9A876]" />
-                    <span>School Name Main Campus · Your City</span>
+                    <span>XYZ School Main Campus · Your City</span>
                   </div>
                 </div>
               </ScrollReveal>

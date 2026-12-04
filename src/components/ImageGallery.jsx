@@ -6,7 +6,7 @@ import { GALLERY_IMAGES } from '../data/images';
 export default function ImageGallery({ 
   images = GALLERY_IMAGES,
   title = "Photographic Archive",
-  subtitle = "Moments, spaces, and community life at School Name"
+  subtitle = "Moments, spaces, and community life at XYZ School"
 }) {
   const [activeIdx, setActiveIdx] = useState(null);
   const touchStartX = useRef(0);

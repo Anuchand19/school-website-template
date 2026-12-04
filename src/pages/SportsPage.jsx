@@ -15,8 +15,8 @@ import { IMAGES } from '../data/images';
 
 export default function SportsPage() {
   usePageMeta(
-    "Sports | School Name",
-    "Discover a culture of discipline, teamwork, confidence and sporting excellence at School Name."
+    "Sports | XYZ School",
+    "Discover a culture of discipline, teamwork, confidence and sporting excellence at XYZ School."
   );
 
   return (
@@ -30,7 +30,7 @@ export default function SportsPage() {
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <img
             src={IMAGES.sportsHero}
-            alt="School Name school playground and pavilion"
+            alt="XYZ School school playground and pavilion"
             className="w-full h-full object-cover filter brightness-[0.42] contrast-[1.05] animate-hero-cinematic"
             style={{ imageRendering: 'auto' }}
             loading="eager"
@@ -92,7 +92,7 @@ export default function SportsPage() {
             <div className="lg:col-span-6">
               <UnifiedImage
                 src={IMAGES.sportsIntro}
-                alt="School Name students at the sports day start"
+                alt="XYZ School students at the sports day start"
                 aspectRatio="aspect-[4/3]"
                 badge="ATHLETIC CULTURE"
                 caption="Sports and games on the school playground, developing lifelong athletic character"
@@ -234,10 +234,10 @@ export default function SportsPage() {
           {/* Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
             <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
-              03 — School Name IN NUMBERS
+              03 — XYZ School IN NUMBERS
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#FAF8F5] font-normal tracking-tight">
-              School Name IN NUMBERS
+              XYZ School IN NUMBERS
             </h2>
             <p className="text-sm sm:text-base text-white/75 font-sans mt-3 leading-relaxed">
               A few verified facts about the school, its campus and its classes.
@@ -349,7 +349,7 @@ export default function SportsPage() {
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <img
             src={IMAGES.sportsCta}
-            alt="School Name school sports day"
+            alt="XYZ School school sports day"
             className="w-full h-full object-cover filter brightness-[0.38] contrast-[1.05] animate-hero-cinematic"
             style={{ imageRendering: 'auto' }}
             loading="lazy"

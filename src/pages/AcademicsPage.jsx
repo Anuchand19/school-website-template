@@ -8,7 +8,7 @@ import { IMAGES } from '../data/images';
 
 export default function AcademicsPage() {
   usePageMeta(
-    "Academics | School Name",
+    "Academics | XYZ School",
     `Learning that builds depth and perspective. Explore our four learning stages from Early Years to Secondary at ${SCHOOL_INFO.name}.`
   );
 
@@ -20,11 +20,11 @@ export default function AcademicsPage() {
       {/* Visual Page Introduction */}
       <PageIntro
         label="ACADEMICS"
-        title="Academics at School Name"
+        title="Academics at XYZ School"
         description="Our curriculum encourages students to think critically, explore ideas across disciplines and apply what they learn to real situations."
         imageSrc={IMAGES.academicsHero}
-        imageAlt="School Name students presenting on stage"
-        imageCaption="Student Presentations · School Name"
+        imageAlt="XYZ School students presenting on stage"
+        imageCaption="Student Presentations · XYZ School"
       />
 
       {/* Persistent Academic Navigation with Touch-Friendly Horizontal Scrolling */}

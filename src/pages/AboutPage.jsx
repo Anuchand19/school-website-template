@@ -8,8 +8,8 @@ import { IMAGES } from '../data/images';
 
 export default function AboutPage() {
   usePageMeta(
-    "About School Name | Excellence Through Education",
-    "At School Name, academic development, creative exploration, character and personal growth come together in one cohesive learning experience."
+    "About XYZ School | Excellence Through Education",
+    "At XYZ School, academic development, creative exploration, character and personal growth come together in one cohesive learning experience."
   );
 
   // Vertical interactive list state for OUR VALUES
@@ -20,9 +20,9 @@ export default function AboutPage() {
     <div className="bg-[#FAF8F5]">
       {/* Visual Page Introduction */}
       <PageIntro
-        label="ABOUT School Name"
+        label="ABOUT XYZ School"
         title="Education built around the whole student."
-        description="At School Name, academic development, creative exploration, character and personal growth come together in one cohesive learning experience."
+        description="At XYZ School, academic development, creative exploration, character and personal growth come together in one cohesive learning experience."
         imageSrc={IMAGES.aboutHero}
         imageAlt={`${SCHOOL_INFO.name} Campus and Community`}
         imageCaption="Covered Pavilion & Playground · Your City, Your State"
@@ -44,7 +44,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-7 space-y-4 sm:space-y-6 text-sm sm:text-base text-[#131E18]/80 font-sans leading-relaxed">
               <p>
-                School Name Higher Secondary School was founded in 2000 in Your Area, Your City. Today it serves students from Pre-KG to Std XII as a private, recognised, co-educational school under the State Board.
+                XYZ School Higher Secondary School was founded in 2000 in Your Area, Your City. Today it serves students from Pre-KG to Std XII as a private, recognised, co-educational school under the State Board.
               </p>
               <p>
                 Located at 15, School Road, our campus brings together multi-storey buildings, courtyards and gardens — a calm environment where children feel secure taking creative and intellectual risks.
@@ -60,7 +60,7 @@ export default function AboutPage() {
           <div className="mt-10 sm:mt-16 relative max-w-4xl mx-auto overflow-hidden aspect-[16/9]">
             <img
               src={IMAGES.aboutCampusArch}
-              alt="School Name school playground and campus grounds from above"
+              alt="XYZ School school playground and campus grounds from above"
               className="absolute inset-0 w-full h-full object-cover"
               loading="lazy"
             />
@@ -159,7 +159,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 04 LEADERSHIP: The people who lead School Name */}
+      {/* 04 LEADERSHIP: The people who lead XYZ School */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
@@ -168,7 +168,7 @@ export default function AboutPage() {
               04 — LEADERSHIP
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
-              The people who lead School Name
+              The people who lead XYZ School
             </h2>
             <p className="text-sm sm:text-base text-[#131E18]/70 font-sans mt-2 sm:mt-3 leading-relaxed">
               The founder, principal and secretary who guide the school — its vision, its classrooms and its everyday running.
@@ -283,7 +283,7 @@ export default function AboutPage() {
               <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center">
                 <img
                   src={IMAGES.aboutFounders}
-                  alt="School Name school faculty and staff community"
+                  alt="XYZ School school faculty and staff community"
                   className="w-full h-full object-cover filter brightness-[0.98]"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
@@ -299,7 +299,7 @@ export default function AboutPage() {
               <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center">
                 <img
                   src={IMAGES.academicsSeminar}
-                  alt="School Name classroom session and learners"
+                  alt="XYZ School classroom session and learners"
                   className="w-full h-full object-cover filter brightness-[0.98]"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
@@ -315,7 +315,7 @@ export default function AboutPage() {
               <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center">
                 <img
                   src={IMAGES.admissionsWalk}
-                  alt="School Name school campus entrance with arch and green hedge"
+                  alt="XYZ School school campus entrance with arch and green hedge"
                   className="w-full h-full object-cover filter brightness-[0.98]"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
@@ -331,17 +331,17 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* End with "Discover School Name" CTA */}
+      {/* End with "Discover XYZ School" CTA */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
             NEXT STEPS
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">
-            Discover School Name
+            Discover XYZ School
           </h2>
           <p className="text-sm sm:text-base text-[#131E18]/75 font-sans leading-relaxed">
-            The best way to understand our ethos is to experience a morning seminar in session. We welcome you to arrange a personal visit to School Name.
+            The best way to understand our ethos is to experience a morning seminar in session. We welcome you to arrange a personal visit to XYZ School.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 sm:gap-4">
             <Link
