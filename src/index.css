@@ -1,0 +1,558 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --color-brand-dark: #131E18;
+  --color-brand-forest: #1A2821;
+  --color-brand-deep: #0E1612;
+  --color-brand-cream: #FAF8F5;
+  --color-brand-cream-muted: #F5F2EA;
+  --color-brand-cream-dark: #EAE4D6;
+  --color-brand-gold: #C9A876;
+  --color-brand-gold-hover: #B29468;
+  --color-brand-sage: #7C9283;
+  --color-brand-sage-light: #E7EDE7;
+  --color-brand-sage-border: #D1DDD2;
+  --color-brand-gray-light: #ECEAE4;
+  --color-brand-gray-mid: #9C988F;
+  --color-brand-gray-dark: #4A4742;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #131E18;
+    background-color: #FAF8F5;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color: #F2EFE8;
+    background-color: #101713;
+    color-scheme: dark;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-width: 320px;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* Mask colour for editorial reveals: cream in light theme, dark in dark theme */
+:root { --mask-bg: #FAF8F5; }
+html.dark { --mask-bg: #101713; }
+
+/* Refined Keyframes for Editorial Reveal & Motion Language */
+@keyframes editorialFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes subtleZoom {
+  0% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Scroll indicator vertical bob: 0px -> 6px -> 0px */
+@keyframes scrollBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+/* Editorial gold line draw from left to right */
+@keyframes drawLine {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+/* Page fade & subtle upward slide transition */
+@keyframes pageFadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Restrained input error micro-shake */
+@keyframes shakeRestrained {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20%, 60% {
+    transform: translateX(-4px);
+  }
+  40%, 80% {
+    transform: translateX(4px);
+  }
+}
+
+.animate-fade-up {
+  animation: editorialFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-up-delay-1 {
+  animation: editorialFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+  opacity: 0;
+}
+
+.animate-fade-up-delay-2 {
+  animation: editorialFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+  opacity: 0;
+}
+
+.animate-scale-reveal {
+  animation: subtleZoom 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scroll-bob {
+  animation: scrollBob 2.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.animate-draw-line {
+  transform-origin: left;
+  animation: drawLine 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-page-enter {
+  animation: pageFadeSlide 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Simple fade-in (used by the gallery lightbox) */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade-in {
+  animation: fadeIn 200ms ease-out forwards;
+}
+
+/* Button arrow: nudges forward on hover of its parent button/link */
+.btn-arrow {
+  transition: transform 250ms ease;
+}
+.btn-primary:hover .btn-arrow,
+.btn-secondary:hover .btn-arrow,
+.group:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+/* One shared caption pill (badges on photos, event labels) */
+.caption-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  border-radius: 2px;
+}
+
+.animate-shake {
+  animation: shakeRestrained 0.35s ease-in-out;
+}
+
+/* Button Micro-Interactions */
+.btn-interactive {
+  transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 250ms ease, background-color 200ms ease, border-color 200ms ease, color 200ms ease;
+}
+.btn-interactive:hover {
+  transform: translateY(-2px);
+}
+.btn-interactive:active {
+  transform: translateY(0.5px) scale(0.98);
+}
+
+/* Two-Button Editorial System (Prompt Section 18) */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  padding: 0.875rem 1.875rem;
+  min-height: 48px;
+  background-color: #131E18;
+  color: #FAF8F5;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border: 1px solid #131E18;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), background-color 200ms ease, box-shadow 200ms ease;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background-color: #1A2821;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(19, 30, 24, 0.12);
+}
+.btn-primary:active {
+  transform: translateY(0.5px) scale(0.99);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  padding: 0.875rem 1.875rem;
+  min-height: 48px;
+  background-color: transparent;
+  color: #131E18;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border: 1px solid rgba(19, 30, 24, 0.28);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+  cursor: pointer;
+}
+.btn-secondary:hover {
+  border-color: #131E18;
+  background-color: #FAF8F5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(19, 30, 24, 0.06);
+}
+.btn-secondary:active {
+  transform: translateY(0.5px) scale(0.99);
+}
+
+/* ==================================================
+   UNIFIED IMAGE & CARD ANIMATION SYSTEM (Prompt 9-15)
+   Consistent, reversible, smooth without snapping
+   ================================================== */
+
+/* Cinematic Hero Slow Zoom (1.00 -> 1.045) */
+@keyframes heroCinematicZoom {
+  0% {
+    transform: scale(1.00) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.045) translate3d(0, -0.8%, 0);
+  }
+}
+
+/* Cinematic hero zoom runs on desktop only — continuous GPU animation on
+   large images costs battery and can drop frames on mobile scrolling */
+@media (max-width: 1023px) {
+  .animate-hero-cinematic {
+    animation: none;
+  }
+}
+
+.animate-hero-cinematic {
+  animation: heroCinematicZoom 18s cubic-bezier(0.25, 1, 0.5, 1) infinite alternate;
+  will-change: transform;
+}
+
+/* Card Interactive Hover Elevation with Smooth Symmetrical Reverse */
+.card-interactive,
+.card-sports {
+  transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1), 
+              box-shadow 450ms cubic-bezier(0.16, 1, 0.3, 1), 
+              border-color 350ms ease,
+              background-color 350ms ease;
+  will-change: transform, box-shadow;
+}
+
+.card-interactive:hover,
+.card-sports:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -8px rgba(19, 30, 24, 0.08);
+}
+
+.card-interactive:active,
+.card-sports:active {
+  transform: translateY(-1px) scale(0.995);
+}
+
+/* Unified Image Container & Inner Zoom (1.0 -> ~1.045) */
+.img-unified-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.img-unified,
+.img-interactive {
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1), 
+              filter 600ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.group:hover .img-unified,
+.group:hover .img-interactive,
+.card-sports:hover .img-unified,
+.card-interactive:hover .img-interactive {
+  transform: scale(1.045) translate3d(0, -2px, 0);
+}
+
+/* Unified Image Hover Overlay (Reverses seamlessly on mouse leave) */
+.img-unified-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(19, 30, 24, 0.85) 0%, rgba(19, 30, 24, 0.35) 45%, rgba(19, 30, 24, 0.05) 100%);
+  opacity: 0.35;
+  transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity;
+}
+
+.group:hover .img-unified-overlay,
+.card-sports:hover .img-unified-overlay {
+  opacity: 0.65;
+}
+
+/* Unified Card Text Motion on Hover (Subtle rise, smooth fall) */
+.card-text-shift {
+  transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.group:hover .card-text-shift,
+.card-sports:hover .card-text-shift {
+  transform: translateY(-4px);
+}
+
+/* Arrow Slide Forward */
+.card-arrow-shift {
+  transition: transform 400ms cubic-bezier(0.16, 1, 0.3, 1), color 250ms ease;
+  will-change: transform;
+}
+
+.group:hover .card-arrow-shift,
+.card-sports:hover .card-arrow-shift {
+  transform: translateX(4px);
+  color: #C9A876;
+}
+
+/* Image Scroll Reveal State (0 -> 1 opacity, 0.97 -> 1 scale, 24px -> 0 translateY) */
+.scroll-image-reveal {
+  opacity: 0;
+  transform: translateY(24px) scale(0.97);
+  transition: opacity 800ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 800ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-image-reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Accessibility: prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2,
+  .animate-scale-reveal,
+  .animate-scroll-bob,
+  .animate-draw-line,
+  .animate-page-enter,
+  .animate-fade-in,
+  .animate-hero-cinematic,
+  .animate-shake {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .btn-interactive:hover,
+  .btn-interactive:active,
+  .btn-primary:hover,
+  .btn-secondary:hover,
+  .card-interactive:hover,
+  .card-sports:hover,
+  .card-text-shift,
+  .card-arrow-shift,
+  .scroll-image-reveal,
+  .img-unified,
+  .group:hover .img-interactive,
+  .group:hover .img-unified {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Touch helpers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle selection & scrollbar */
+::selection {
+  background-color: rgba(201, 168, 118, 0.25);
+  color: #131E18;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8D4C8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9C988F;
+}
+
+/* ---------- Dark mode: flip the site's cream/ink palette when .dark is on <html> ----------
+   The site uses hardcoded hex utilities, so these plain overrides remap them. Photos,
+   gold accents and already-dark sections are left alone. */
+.dark .bg-\[\#FAF8F5\] { background-color: #101713; }
+.dark .bg-\[\#FAF8F5\]\/60 { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/80 { background-color: color-mix(in oklab, #101713 80%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/96 { background-color: color-mix(in oklab, #101713 96%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/10 { background-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
+.dark .bg-\[\#F5F2EA\], .dark .bg-\[\#F3EFE6\] { background-color: #182420; }
+.dark .bg-\[\#EAE4D6\], .dark .bg-\[\#ECEAE4\], .dark .bg-\[\#E7EDE7\] { background-color: #223129; }
+.dark .bg-white { background-color: #1C2922; }
+.dark .bg-\[\#131E18\] { background-color: #1E2A23; }
+.dark .bg-\[\#131E18\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
+.dark .bg-\[\#131E18\]\/90 { background-color: color-mix(in oklab, #101713 90%, transparent); }
+.dark .bg-\[\#131E18\]\/96 { background-color: color-mix(in oklab, #101713 96%, transparent); }
+.dark .bg-\[\#131E18\]\/80 { background-color: color-mix(in oklab, #101713 80%, transparent); }
+.dark .bg-\[\#131E18\]\/70 { background-color: color-mix(in oklab, #101713 70%, transparent); }
+.dark .bg-\[\#131E18\]\/10 { background-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
+.dark .bg-\[\#131E18\]\/5 { background-color: color-mix(in oklab, #F2EFE8 5%, transparent); }
+.dark .bg-\[\#1A2821\] { background-color: #24332B; }
+.dark .text-\[\#131E18\] { color: #F2EFE8; }
+.dark .text-\[\#131E18\]\/80 { color: color-mix(in oklab, #F2EFE8 80%, transparent); }
+.dark .text-\[\#131E18\]\/75 { color: color-mix(in oklab, #F2EFE8 75%, transparent); }
+.dark .text-\[\#131E18\]\/70 { color: color-mix(in oklab, #F2EFE8 70%, transparent); }
+.dark .text-\[\#131E18\]\/65 { color: color-mix(in oklab, #F2EFE8 65%, transparent); }
+.dark .text-\[\#131E18\]\/60 { color: color-mix(in oklab, #F2EFE8 60%, transparent); }
+.dark .text-\[\#131E18\]\/50 { color: color-mix(in oklab, #F2EFE8 50%, transparent); }
+.dark .text-\[\#131E18\]\/40 { color: color-mix(in oklab, #F2EFE8 40%, transparent); }
+.dark .text-\[\#131E18\]\/30 { color: color-mix(in oklab, #F2EFE8 30%, transparent); }
+.dark .text-\[\#131E18\]\/20 { color: color-mix(in oklab, #F2EFE8 20%, transparent); }
+.dark .text-\[\#131E18\]\/85 { color: color-mix(in oklab, #F2EFE8 85%, transparent); }
+.dark .text-\[\#4A4742\] { color: #C9C4B8; }
+.dark .text-\[\#9C988F\] { color: #B9B4A8; }
+.dark .text-\[\#7C9283\] { color: #9DB3A4; }
+.dark .border-\[\#131E18\]\/10 { border-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
+.dark .border-\[\#131E18\]\/8 { border-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
+.dark .border-\[\#131E18\]\/12 { border-color: color-mix(in oklab, #F2EFE8 14%, transparent); }
+.dark .border-\[\#131E18\]\/15 { border-color: color-mix(in oklab, #F2EFE8 16%, transparent); }
+.dark .border-\[\#131E18\]\/20 { border-color: color-mix(in oklab, #F2EFE8 20%, transparent); }
+.dark .border-\[\#131E18\]\/25 { border-color: color-mix(in oklab, #F2EFE8 25%, transparent); }
+.dark .border-\[\#131E18\]\/30 { border-color: color-mix(in oklab, #F2EFE8 30%, transparent); }
+.dark .border-\[\#D1DDD2\] { border-color: color-mix(in oklab, #F2EFE8 15%, transparent); }
+.dark .divide-\[\#131E18\]\/10 > * + * { border-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
+.dark .ring-\[\#131E18\]\/10 { --tw-ring-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
+.dark .bg-\[\#F5F2EA\]\/30 { background-color: color-mix(in oklab, #182420 30%, transparent); }
+.dark .bg-\[\#F5F2EA\]\/40 { background-color: color-mix(in oklab, #182420 40%, transparent); }
+.dark .bg-\[\#F5F2EA\]\/70 { background-color: color-mix(in oklab, #182420 70%, transparent); }
+.dark .bg-\[\#F3EFE6\]\/60 { background-color: color-mix(in oklab, #182420 60%, transparent); }
+.dark .bg-\[\#1A2821\]\/95 { background-color: color-mix(in oklab, #101713 95%, transparent); }
+.dark .hover\:bg-\[\#F5F2EA\]\/30:hover { background-color: color-mix(in oklab, #182420 30%, transparent); }
+.dark .hover\:bg-\[\#F5F2EA\]\/40:hover { background-color: color-mix(in oklab, #182420 40%, transparent); }
+.dark .hover\:bg-\[\#FAF8F5\]\/60:hover { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .divide-\[\#131E18\]\/15 > * + * { border-color: color-mix(in oklab, #F2EFE8 16%, transparent); }
+
+/* Hero headline sits over a bright photo in both modes, so it stays dark in dark mode too */
+.dark .hero-keep-dark { color: #131E18; }
+.dark .hero-keep-dark-sub { color: color-mix(in oklab, #131E18 80%, transparent); }
+
+/* Hero bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */
+.hero-dissolve-bottom {
+  background: linear-gradient(to top, #FAF8F5 0%, rgba(250, 248, 245, 0.85) 30%, rgba(250, 248, 245, 0) 100%);
+}
+.dark .hero-dissolve-bottom {
+  background: linear-gradient(to top, #101713 0%, rgba(16, 23, 19, 0.85) 30%, rgba(16, 23, 19, 0) 100%);
+}
+
+/* Dark mode for the plain-CSS button system and scrollbar */
+.dark .btn-primary { background-color: #C9A876; color: #131E18; border-color: #C9A876; }
+.dark .btn-primary:hover { background-color: #D4A84D; }
+.dark .btn-secondary { color: #F2EFE8; border-color: rgba(242, 239, 232, 0.35); }
+.dark .btn-secondary:hover { border-color: #F2EFE8; background-color: #1E2A23; }
+.dark ::-webkit-scrollbar-track { background: #101713; }
+.dark ::-webkit-scrollbar-thumb { background: #2E4036; }
+.dark ::selection { color: #F2EFE8; }
+
+/* Header over a bright hero photo: keep the nav dark in dark mode too (home hero is bright) */
+.dark .header-keep-dark, .dark .header-keep-dark * { color: #131E18; }
+.dark .header-keep-dark { border-color: rgba(19, 30, 24, 0.25); }
+
+/* Hero Admissions button sits over the bright photo: keep it dark in dark mode too */
+.dark .hero-keep-dark-btn { color: #131E18; border-color: rgba(19, 30, 24, 0.35); }
+.dark .hero-keep-dark-btn:hover { border-color: #131E18; background-color: rgba(250, 248, 245, 0.85); }
+
+/* Footer: keep it deep in dark mode and lift the faint small print */
+.dark footer { background-color: #0A100D; }
+.dark footer .text-white\/40 { color: rgba(255, 255, 255, 0.65); }
+.dark footer .text-white\/50 { color: rgba(255, 255, 255, 0.75); }
+.dark footer .text-white\/60 { color: rgba(255, 255, 255, 0.8); }
+
+/* Events date pill: the dark ink pill vanishes against the dark card — lift it with a gold edge */
+.dark .event-date-pill { background-color: #24332B; border: 1px solid rgba(201, 168, 118, 0.45); }
+
+/* Contact map: dim the bright embed in dark mode so it stops clashing with the page */
+.dark .contact-map iframe { filter: brightness(0.85) contrast(0.95); }
+
+/* Form error reds in dark mode */
+.dark .text-red-600 { color: #f87171; }
+.dark .border-red-500 { border-color: #ef4444; }
+
+/* Preloader watermark stays a faint ghost in dark mode too */
+.dark .preloader-watermark { color: rgba(242, 239, 232, 0.05); }
+.dark .bg-white\/50 { background-color: color-mix(in oklab, #1C2922 55%, transparent); }
+.dark .bg-white\/70 { background-color: color-mix(in oklab, #1C2922 75%, transparent); }
+.dark .hover\:bg-white:hover { background-color: #1C2922; }
+.dark .bg-\[\#FAF8F5\]\/60 { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .bg-\[\#E7EDE7\] { background-color: #223129; }

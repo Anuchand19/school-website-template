@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Placeholder photo block — replace with your school's own photos -->
+  <defs>
+    <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F2EA"/>
+      <stop offset="1" stop-color="#EAE4D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ph)"/>
+  <g>
+    <rect x="330" y="215" width="140" height="105" rx="10" fill="none" stroke="#C9A876" stroke-width="3"/>
+    <circle cx="368" cy="248" r="15" fill="none" stroke="#C9A876" stroke-width="3"/>
+    <path d="M330 295 L382 248 L418 280 L448 254 L470 272 L470 320 L330 320 Z" fill="#C9A876" opacity="0.35"/>
+  </g>
+  <text x="400" y="365" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#131E18" text-anchor="middle" opacity="0.7">Your photo here</text>
+  <text x="400" y="400" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#131E18" text-anchor="middle" opacity="0.45">Replace with your school's photo</text>
+</svg>
