@@ -29,7 +29,7 @@ function InstagramBadge({ href, label }) {
 /* Placeholder video block — replace with your school's own video embed. */
 function VideoPlaceholder({ label }) {
   return (
-    <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 bg-[#F5F2EA]">
+    <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 bg-[#F5F2EA] rounded-2xl">
       <img
         src="/images/stage.jpg"
         alt=""
@@ -139,8 +139,8 @@ export default function GalleryPage() {
               { title: 'Annual Sports Day — Day 2', date: 'Add date', img: '/images/sportsday.jpg' },
               { title: 'Cultural Festival Reel', date: 'Add date', img: '/images/dance.jpg' },
             ].map((reel) => (
-              <div key={reel.title} className="overflow-hidden border border-[#131E18]/10 bg-white">
-                <div className="relative aspect-video w-full overflow-hidden bg-black">
+              <div key={reel.title} className="overflow-hidden border border-[#131E18]/10 bg-white rounded-2xl">
+                <div className="relative aspect-video w-full overflow-hidden bg-black rounded-2xl">
                   <img
                     src={reel.img}
                     alt=""

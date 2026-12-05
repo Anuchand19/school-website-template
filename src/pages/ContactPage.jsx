@@ -109,7 +109,7 @@ export default function ContactPage() {
               href="https://www.google.com/maps/search/?api=1&query=Your+School+Name"
               target="_blank"
               rel="noreferrer"
-              className="group block border border-[#131E18]/15 bg-white shadow-sm overflow-hidden transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
+              className="group block border border-[#131E18]/15 bg-white shadow-sm overflow-hidden transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] rounded-2xl"
             >
               <div className="relative">
                 <img
@@ -132,7 +132,7 @@ export default function ContactPage() {
               <p className="px-4 pb-3 -mt-1 text-[10px] font-sans text-[#131E18]/40">Map placeholder — replace with your school's map image</p>
             </a>
 
-            <div className="p-5 sm:p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-2 text-xs font-sans">
+            <div className="p-5 sm:p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-2 text-xs font-sans rounded-2xl">
               <div className="flex items-center gap-2 text-[#131E18] font-semibold uppercase tracking-wider">
                 <Clock className="w-4 h-4 text-[#C9A876]" />
                 <span>Admissions Office Hours</span>
@@ -147,7 +147,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right Column: Polished Enquiry Form */}
-          <div className="lg:col-span-7 bg-[#FAF8F5] border border-[#131E18]/15 p-6 sm:p-10 lg:p-12 shadow-sm">
+          <div className="lg:col-span-7 bg-[#FAF8F5] border border-[#131E18]/15 p-6 sm:p-10 lg:p-12 shadow-sm rounded-3xl">
             
             {submitted ? (
               <div className="py-10 sm:py-12 text-center space-y-4 animate-fade-up">
@@ -361,7 +361,7 @@ export default function ContactPage() {
             </h2>
           </div>
 
-          <div className="contact-map relative w-full h-72 sm:h-96 border border-[#131E18]/20 overflow-hidden shadow-sm bg-[#F5F2EA]">
+          <div className="contact-map relative w-full h-72 sm:h-96 border border-[#131E18]/20 overflow-hidden shadow-sm bg-[#F5F2EA] rounded-2xl">
             <img
               src="/images/placeholder.svg"
               alt="Map placeholder — replace with your school's location map"

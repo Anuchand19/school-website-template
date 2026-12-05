@@ -29,7 +29,7 @@ export default function ThemeToggle({ overDark = false, keepDark = false }) {
       onClick={() => setIsDark((d) => !d)}
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
       title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-      className={`min-h-[44px] min-w-[44px] px-2 flex items-center justify-center transition-colors duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${keepDark ? 'header-keep-dark' : ''} ${
+      className={`min-h-[44px] min-w-[44px] px-2 flex items-center justify-center rounded-full transition-colors duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${keepDark ? 'header-keep-dark' : ''} ${
         overDark
           ? 'text-[#FAF8F5]/85 hover:text-[#C9A876]'
           : 'text-[#131E18]/80 hover:text-[#C9A876]'
